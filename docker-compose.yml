@@ -1,0 +1,7 @@
+services:
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        - API_URL=/n8n/webhook/mon-appli-test/
+    restart: unless-stopped

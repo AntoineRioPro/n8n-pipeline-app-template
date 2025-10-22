@@ -1,0 +1,8 @@
+services:
+  frontend:
+    networks:
+      - webnet
+networks:
+  webnet:
+    external: true
+    name: docker-server_webnet

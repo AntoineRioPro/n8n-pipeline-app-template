@@ -1,0 +1,4 @@
+docker-compose.override.yml
+
+n8n-data/
+postgres-data/

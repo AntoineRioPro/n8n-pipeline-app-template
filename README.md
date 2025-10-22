@@ -1,0 +1,1 @@
+IMPORTANT: Change 'your-app-name-here' below AND rename the parent directory to match your application's unique name (e.g., 'invoice-app').
